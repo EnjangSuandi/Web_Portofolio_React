@@ -1,0 +1,96 @@
+#root {
+  width: 900px;
+  margin: 0 auto;
+  color: whitesmoke;
+}
+
+main {
+  margin: 30px 0;
+}
+
+nav ul {
+  display: flex;
+}
+
+nav ul li {
+  padding-right: 12px;
+  color: grey;
+}
+
+header {
+  margin-top: 50px;
+}
+
+header h1 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+header p {
+  margin-top: 20px;
+  display: flex;
+  color: grey;
+}
+
+header p svg {
+padding-right: 5px;
+}
+
+section h2 {
+  margin-top: 50px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+section h2 a {
+  color: orange;
+}
+
+section div {
+  margin-top: 30px;
+}
+
+section p {
+  margin-top: 10px;
+}
+
+.detail {
+  line-height: 1.6;
+  color: whitesmoke;
+}
+
+.description {
+  color: grey;
+  font-size: 16px;
+}
+
+.link-navbar li a {
+  text-decoration: none;
+  color: grey;
+}
+
+.link-project a {
+  text-decoration: none;
+  color: whitesmoke;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.link-comunication a {
+  padding-right: 20px;
+  font-weight: 0;
+  text-decoration: none;
+  color: grey;
+}
+
+.link-navbar li a:hover {
+  color: orange;
+}
+
+.link-comunication a:hover {
+  color: orange;
+}
+
+.link-project a:hover {
+  color: orange;
+}
