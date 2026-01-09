@@ -44,7 +44,7 @@ function App() {
         <div className='link-project'>
           <a href="">Rompok Kayu</a>
           <p className='description'>UI/UX Designer | 2025</p>
-          <p>Deskripsi Project</p>
+          <p>Deskripsi</p>
         </div>
                 <div className='link-project'>
           <a href="">Web Portofolio</a>
